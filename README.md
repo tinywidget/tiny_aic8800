@@ -35,11 +35,32 @@ and the program has to call `Join` again.
 | `wifinet` | the internet on top, with [lneto](https://github.com/soypat/lneto) |
 | `firmware` | puts AICSemi's firmware into programs |
 
+## How fast it is
+
+Measured on the Lyra Zero W:
+
+| | |
+| --- | --- |
+| Joining a network with WPA2 | about 1 second |
+| Downloading | about 500 KB/s |
+
+The driver polls the USB port, and the radio uses 802.11n on 20 MHz.
+
+The weather app [tinyweather](https://github.com/tinywidget/tinyweather) gets its
+forecasts with this driver.
+
 ## Build
 
-The TinyGo port and the USB host come from `tinygo_rk3506`, which isn't
-published and has to be next to this folder. First download the firmware, which
-isn't in this repository because its license terms aren't clear:
+The TinyGo port and the USB host come from
+[tinygo_rk3506](https://github.com/tinywidget/tinygo_rk3506), which has to be next
+to this folder:
+
+    git clone https://github.com/tinywidget/tinygo_rk3506
+    git clone https://github.com/tinywidget/tiny_aic8800
+    cd tiny_aic8800
+
+First download the firmware, which isn't in this repository because its license
+terms aren't clear:
 
     tools/firmware.sh
 
