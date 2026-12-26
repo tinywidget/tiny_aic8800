@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"time"
 
-	"tinygo_rk3506/aic8800"
+	aic8800 "github.com/tinywidget/tiny_aic8800"
 	"tinygo_rk3506/usb"
 )
 

@@ -1,0 +1,2 @@
+firmware/*.bin*
+cmd/wificonnect/network.txt

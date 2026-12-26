@@ -1,8 +1,8 @@
 #!/bin/sh
-# Downloads AICSemi's firmware for the Wi-Fi chip into aic8800/firmware. It
+# Downloads AICSemi's firmware for the Wi-Fi chip into firmware/. It
 # isn't in this repository because its license terms aren't clear.
 set -eu
-cd "$(dirname "$0")/../aic8800/firmware"
+cd "$(dirname "$0")/../firmware"
 from=https://raw.githubusercontent.com/radxa-pkg/aic8800/d0b8883ce132d1d80b81ba1677a62ddf1f1d2cd9/src/USB/driver_fw/fw/aic8800DC
 get() {
 	if ! echo "$2  $1" | sha256sum -c --status 2>/dev/null; then

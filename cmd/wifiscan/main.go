@@ -12,8 +12,8 @@ import (
 	"time"
 	"unsafe"
 
-	"tinygo_rk3506/aic8800"
-	"tinygo_rk3506/aic8800/firmware"
+	aic8800 "github.com/tinywidget/tiny_aic8800"
+	"github.com/tinywidget/tiny_aic8800/firmware"
 	"tinygo_rk3506/usb"
 )
 

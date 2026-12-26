@@ -21,10 +21,10 @@ import (
 	"strings"
 	"time"
 
-	"tinygo_rk3506/aic8800"
-	"tinygo_rk3506/aic8800/firmware"
+	aic8800 "github.com/tinywidget/tiny_aic8800"
+	"github.com/tinywidget/tiny_aic8800/firmware"
+	"github.com/tinywidget/tiny_aic8800/wifinet"
 	"tinygo_rk3506/usb"
-	"tinygo_rk3506/wifinet"
 )
 
 //go:embed network.txt
